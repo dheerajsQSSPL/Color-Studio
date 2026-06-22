@@ -115,19 +115,6 @@ ng build
 
 Build files will be generated inside:
 
-```text
-dist/
-```
-
----
-
-## 🧪 Running Tests
-
-Execute unit tests:
-
-```bash
-ng test
-```
 
 ---
 
@@ -160,14 +147,10 @@ This project demonstrates:
 
 ## 👨‍💻 Author
 
-**Dheeraj**
+**Dheeraj S**
 
 Passionate about Angular, .NET, Cloud, and Full-Stack Development.
 
 ---
-
-## 📜 License
-
-This project is licensed under the MIT License.
 
 Feel free to use, modify, and enhance it for learning purposes.
